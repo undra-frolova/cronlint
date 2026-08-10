@@ -1,0 +1,9 @@
+[project]
+name = "cronlint"
+version = "0.1.0"
+description = "Report invalid cron fields and overlapping schedules"
+authors = [{ name = "Ines Ortega" }]
+requires-python = ">=3.10"
+
+[project.scripts]
+cronlint = "cronlint.cli:main"
